@@ -1,0 +1,44 @@
+{
+ "id": "w098",
+ "repo": "korenorishu",
+ "repository": "https://github.com/boku-kai/korenorishu",
+ "title": "是則集",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%AF%E5%89%87%E9%9B%86%E3%81%AE%E8%A1%A8%E7%B4%99.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E6%98%AF%E5%89%87%E9%9B%86%E3%81%AE%E8%A1%A8%E7%B4%99.jpg",
+   "width": 887,
+   "height": 1035,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "https://bunka.nii.ac.jp/heritages/detail/169031",
+   "description": "是則集の表紙",
+   "date": "Heian period"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%AF%E5%89%87%E9%9B%86%E3%81%AE%E6%9C%AC%E6%96%87.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E6%98%AF%E5%89%87%E9%9B%86%E3%81%AE%E6%9C%AC%E6%96%87.jpg",
+   "width": 907,
+   "height": 1052,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "https://bunka.nii.ac.jp/heritages/detail/169031",
+   "description": "是則集の本文",
+   "date": "Heian period"
+  }
+ ],
+ "books": []
+}
